@@ -22,8 +22,8 @@ class TrainGoalController(Node):
         self.max_wheel_speed = 30.0       # rad/s
         self.max_steering_angle = 0.8    # rad
 
-        self.distance_gain = 0.8
-        self.steering_gain = 0.8
+        self.distance_gain = 1.5
+        self.steering_gain = 1.0
 
         self.position_tolerance = 0.15   # meters
 
@@ -70,14 +70,14 @@ class TrainGoalController(Node):
         q = msg.pose.orientation
 
         # Convert quaternion to yaw
-        self.yaw = -math.atan2(
+        self.yaw = math.atan2(
             2.0 * (q.w * q.z + q.x * q.y),
             1.0 - 2.0 * (q.y * q.y + q.z * q.z)
         )
 
     def normalize_angle(self, angle):
 
-        return -math.atan2(math.sin(angle), math.cos(angle))
+        return math.atan2(math.sin(angle), math.cos(angle))
 
     def publish_commands(self, wheel_speed, steering_angle):
 
@@ -122,12 +122,14 @@ class TrainGoalController(Node):
             return
 
         # Calculate desired heading
-        desired_heading = math.atan2(dy, dx)
+        desired_heading = math.atan2(-dx, dy)
 
         # Calculate heading error
         heading_error = self.normalize_angle(
             desired_heading - self.yaw
         )
+
+        print(dy, dx, heading_error)
 
         # Proportional steering controller
         steering_angle = self.steering_gain * heading_error
