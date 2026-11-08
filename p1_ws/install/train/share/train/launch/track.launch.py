@@ -24,7 +24,7 @@ def generate_launch_description():
     world = os.path.join(
         get_package_share_directory('train'),
         'worlds',
-        'sonoma_raceway.world'
+        'formulapi_track1.world'
     )
 
     # Launch Description to run Gazebo Server
