@@ -1,0 +1,1608 @@
+<?xml version="1.0" ?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version:1.6.0-4-g7f85cfe  Build Version:1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="train" xmlns:xacro="http://ros.org/wiki/xacro">
+
+  <xacro:macro name="body_color_chasis">
+      <visual>
+      <material>
+          <ambient>0.894117647058823 0.894117647058823 0.894117647058823 1</ambient>
+          <diffuse>0.894117647058823 0.894117647058823 0.894117647058823 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular>
+          <emissive>0 0 0 0</emissive>
+      </material>
+      </visual>
+  </xacro:macro>
+
+
+
+  <link name="Chassis">
+    <inertial>
+      <origin
+        xyz="-0.000726192817273046 -0.00151548729818855 0.176850421715321"
+        rpy="0 0 0" />
+      <mass
+        value="65.9180048649761" />
+      <inertia
+        ixx="7.0490406177437"
+        ixy="-0.0138370094652523"
+        ixz="0.00658925260063075"
+        iyy="3.10525415663713"
+        iyz="0.0381877778452548"
+        izz="7.77888031210855" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/Chassis.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/Chassis.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="LiDar_Link">
+    <inertial>
+      <origin
+        xyz="0 0 0.01905"
+        rpy="0 0 0" />
+      <mass
+        value="0.23649304818178" />
+      <inertia
+        ixx="0.000145423861763475"
+        ixy="0"
+        ixz="-3.8698796486165E-37"
+        iyy="0.000145423861763475"
+        iyz="-2.20825763055632E-37"
+        izz="0.00023363177791509" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LiDar_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LiDar_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="LiDar_Joint"
+    type="fixed">
+    <origin
+      xyz="0 0.2794 0.39116"
+      rpy="0 0 0" />
+    <parent
+      link="Chassis" />
+    <child
+      link="LiDar_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link name="RWMount_Link">
+    <inertial>
+      <origin
+        xyz="0 0 0.0610972345459323"
+        rpy="0 0 0" />
+      <mass
+        value="0.744827395936898" />
+      <inertia
+        ixx="0.00227565933653894"
+        ixy="1.0842021724855E-19"
+        ixz="-2.33212686870183E-20"
+        iyy="0.00216315322900534"
+        iyz="-2.25867174795195E-19"
+        izz="0.000584647791332002" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RWMount_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RWMount_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="RWMount_Joint"
+    type="revolute">
+    <origin
+      xyz="0.1905 0.25019 -0.127"
+      rpy="0 0 0" />
+    <parent
+      link="Chassis" />
+    <child
+      link="RWMount_Link" />
+    <limit lower="-1.4" upper="1.4" effort="100" velocity="100"/>
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link name="RW1_Link">
+    <inertial>
+      <origin
+        xyz="0.0820689053428176 1.17356124818002E-12 -4.14943079896091E-12"
+        rpy="0 0 0" />
+      <mass
+        value="1.66775253081747" />
+      <inertia
+        ixx="0.0104570476508557"
+        ixy="2.72019819863578E-14"
+        ixz="-3.9920431449952E-14"
+        iyy="0.00611269427447671"
+        iyz="2.07270141557605E-12"
+        izz="0.00611269428013748" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RW1_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RW1_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="RW1_Joint"
+    type="continuous">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="RWMount_Link" />
+    <child
+      link="RW1_Link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link name="LWMount_Link">
+    <inertial>
+      <origin
+        xyz="2.77555756156289E-17 5.55111512312578E-17 0.0610972345459322"
+        rpy="0 0 0" />
+      <mass
+        value="0.744827395936898" />
+      <inertia
+        ixx="0.00227565933653894"
+        ixy="-2.16840434497101E-19"
+        ixz="3.75771830236056E-19"
+        iyy="0.00216315322900534"
+        iyz="-1.46357677877393E-19"
+        izz="0.000584647791332001" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LWMount_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LWMount_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="LWMount_Joint"
+    type="revolute">
+    <origin
+      xyz="-0.1905 0.25019 -0.127"
+      rpy="0 0 0" />
+    <parent
+      link="Chassis" />
+    <child
+      link="LWMount_Link" />
+    <limit lower="-1.4" upper="1.4" effort="100" velocity="100"/>
+    <axis
+      xyz="0 0 -1" />
+  </joint>
+  <link name="LW1_Link">
+    <inertial>
+      <origin
+        xyz="-0.0820689053513003 6.99107438606461E-13 7.69606600670159E-13"
+        rpy="0 0 0" />
+      <mass
+        value="1.66775253096601" />
+      <inertia
+        ixx="0.0104570476502394"
+        ixy="-8.89950006049967E-14"
+        ixz="-4.73662401945171E-14"
+        iyy="0.00611269427998446"
+        iyz="-2.00663107424038E-12"
+        izz="0.0061126942742923" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LW1_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LW1_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="LW1_Joint"
+    type="continuous">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="LWMount_Link" />
+    <child
+      link="LW1_Link" />
+    <axis
+      xyz="-1 0 0" />
+  </joint>
+  <link name="RW2_Link">
+    <inertial>
+      <origin
+        xyz="0.0820689053452203 4.99378316476395E-13 -2.60624855030755E-13"
+        rpy="0 0 0" />
+      <mass
+        value="1.66775253103351" />
+      <inertia
+        ixx="0.0104570476507198"
+        ixy="7.79248694927562E-14"
+        ixz="-6.08045710275227E-14"
+        iyy="0.00611269428073009"
+        iyz="-5.55308476416872E-14"
+        izz="0.00611269427373921" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RW2_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RW2_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="RW2_Joint"
+    type="continuous">
+    <origin
+      xyz="0.1905 -0.25781 -0.127"
+      rpy="0 0 0" />
+    <parent
+      link="Chassis" />
+    <child
+      link="RW2_Link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link name="LW2_Link">
+    <inertial>
+      <origin
+        xyz="-0.0820689053451313 5.97855098760647E-14 8.55204795868758E-13"
+        rpy="0 0 0" />
+      <mass
+        value="1.66775253081777" />
+      <inertia
+        ixx="0.0104570476508894"
+        ixy="3.14828582544957E-14"
+        ixz="-4.06890855006346E-14"
+        iyy="0.00611269427627817"
+        iyz="3.34352257226391E-12"
+        izz="0.00611269427851787" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LW2_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LW2_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="LW2_Joint"
+    type="continuous">
+    <origin
+      xyz="-0.1905 -0.25781 -0.127"
+      rpy="0 0 0" />
+    <parent
+      link="Chassis" />
+    <child
+      link="LW2_Link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link name="Car1_Link">
+    <inertial>
+      <origin
+        xyz="5.47245979920508E-08 5.40696024312615E-05 0.244174877105867"
+        rpy="0 0 0" />
+      <mass
+        value="175.07509873348" />
+      <inertia
+        ixx="11.9383457450292"
+        ixy="4.15309510115591E-06"
+        ixz="2.26917163238657E-06"
+        iyy="6.47836518354241"
+        iyz="0.00224201214033744"
+        izz="11.2226906905423" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/Car1_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/Car1_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Car1_Joint"
+    type="revolute">
+    <origin
+      xyz="-0.15551 -0.9364 0"
+      rpy="0 0 -0.34907" />
+    <parent
+      link="Chassis" />
+    <child
+      link="Car1_Link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-0.3491"
+      upper="0.3491"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link name="RC1_Link">
+    <inertial>
+      <origin
+        xyz="0.00712365519439023 5.6621374255883E-15 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.0158054597456757" />
+      <inertia
+        ixx="2.83905825008156E-06"
+        ixy="-5.29395592033938E-23"
+        ixz="-2.33183189872765E-23"
+        iyy="1.72181314626797E-06"
+        iyz="3.62972910862422E-25"
+        izz="1.72181314626797E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RC1_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RC1_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="RC1_Joint"
+    type="fixed">
+    <origin
+      xyz="0.228599999999997 0 0.3048"
+      rpy="0 0 0" />
+    <parent
+      link="Car1_Link" />
+    <child
+      link="RC1_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link name="LC1_Link">
+    <inertial>
+      <origin
+        xyz="-0.00712365519438346 5.88418203051333E-15 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.0158054597456757" />
+      <inertia
+        ixx="2.83905825008156E-06"
+        ixy="4.76456032830544E-22"
+        ixz="-2.33183407622962E-23"
+        iyy="1.72181314626796E-06"
+        iyz="3.62973249812471E-25"
+        izz="1.72181314626796E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LC1_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LC1_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="LC1_Joint"
+    type="fixed">
+    <origin
+      xyz="-0.228600000000005 0 0.3048"
+      rpy="0 0 0" />
+    <parent
+      link="Car1_Link" />
+    <child
+      link="LC1_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link name="RW3_Link">
+    <inertial>
+      <origin
+        xyz="0.0820689053477247 1.47237777525788E-12 -6.13603612364955E-12"
+        rpy="0 0 0" />
+      <mass
+        value="1.66775253141354" />
+      <inertia
+        ixx="0.010457047650486"
+        ixy="2.81985806233065E-14"
+        ixz="-2.0651213069957E-13"
+        iyy="0.00611269427762498"
+        iyz="-3.53150683285821E-12"
+        izz="0.00611269427649231" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RW3_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RW3_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="RW3_Joint"
+    type="continuous">
+    <origin
+      xyz="0.165099999999997 0.254000000000003 -0.127"
+      rpy="0 0 0" />
+    <parent
+      link="Car1_Link" />
+    <child
+      link="RW3_Link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link name="LW3_Link">
+    <inertial>
+      <origin
+        xyz="-0.0820689053442528 1.44806389101859E-12 6.69644895090471E-12"
+        rpy="0 0 0" />
+      <mass
+        value="1.66775253104421" />
+      <inertia
+        ixx="0.0104570476507963"
+        ixy="9.79169002823799E-14"
+        ixz="-5.3528054092864E-15"
+        iyy="0.00611269427975206"
+        iyz="2.5253363718216E-12"
+        izz="0.00611269427474826" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LW3_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LW3_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="LW3_Joint"
+    type="continuous">
+    <origin
+      xyz="-0.165100000000005 0.254000000000003 -0.127"
+      rpy="0 0 0" />
+    <parent
+      link="Car1_Link" />
+    <child
+      link="LW3_Link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link name="RW4_Link">
+    <inertial>
+      <origin
+        xyz="0.0820689053449435 -1.56341606327715E-12 6.77927158854175E-12"
+        rpy="0 0 0" />
+      <mass
+        value="1.66775253126636" />
+      <inertia
+        ixx="0.0104570476506881"
+        ixy="4.32178164783137E-14"
+        ixz="4.2379363333493E-14"
+        iyy="0.00611269427975017"
+        iyz="-2.54853681496556E-12"
+        izz="0.00611269427453228" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RW4_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RW4_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="RW4_Joint"
+    type="continuous">
+    <origin
+      xyz="0.165099999999997 -0.253999999999997 -0.127"
+      rpy="0 0 0" />
+    <parent
+      link="Car1_Link" />
+    <child
+      link="RW4_Link" />
+    <axis
+      xyz="-1 0 0" />
+  </joint>
+  <link name="LW4_Link">
+    <inertial>
+      <origin
+        xyz="-0.0820689053460966 -1.94244620388417E-12 -5.23175947009236E-12"
+        rpy="0 0 0" />
+      <mass
+        value="1.66775253107541" />
+      <inertia
+        ixx="0.0104570476505772"
+        ixy="-2.41675169460054E-14"
+        ixz="2.92653042149769E-13"
+        iyy="0.00611269427777783"
+        iyz="3.45881026994647E-12"
+        izz="0.00611269427654288" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LW4_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LW4_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="LW4_Joint"
+    type="continuous">
+    <origin
+      xyz="-0.165100000000006 -0.253999999999997 -0.127"
+      rpy="0 0 0" />
+    <parent
+      link="Car1_Link" />
+    <child
+      link="LW4_Link" />
+    <axis
+      xyz="-1 0 0" />
+  </joint>
+  <link name="Car2_Link">
+    <inertial>
+      <origin
+        xyz="5.47245934123808E-08 5.40696024298182E-05 0.244174877105868"
+        rpy="0 0 0" />
+      <mass
+        value="175.07509873348" />
+      <inertia
+        ixx="11.9383457450291"
+        ixy="4.15309510061816E-06"
+        ixz="2.26917163283263E-06"
+        iyy="6.47836518354238"
+        iyz="0.00224201214033839"
+        izz="11.2226906905423" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/Car2_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/Car2_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Car2_Joint"
+    type="revolute">
+    <origin
+      xyz="0.156030668919999 -0.860430024231528 0"
+      rpy="0 0 0.349065850398839" />
+    <parent
+      link="Car1_Link" />
+    <child
+      link="Car2_Link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-0.3491"
+      upper="0.3491"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link name="RC2_Link">
+    <inertial>
+      <origin
+        xyz="0.00712365519438921 0 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.0158054597456757" />
+      <inertia
+        ixx="2.83905825008157E-06"
+        ixy="9.62803900914151E-22"
+        ixz="-4.59808133111634E-24"
+        iyy="1.72181314626797E-06"
+        iyz="-2.35098870164458E-38"
+        izz="1.72181314626797E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RC2_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RC2_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="RC2_Joint"
+    type="fixed">
+    <origin
+      xyz="0.228599999999997 0 0.3048"
+      rpy="0 0 0" />
+    <parent
+      link="Car2_Link" />
+    <child
+      link="RC2_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link name="LC2_Link">
+    <inertial>
+      <origin
+        xyz="-0.00712365519438396 0 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.0158054597456757" />
+      <inertia
+        ixx="2.83905825008157E-06"
+        ixy="7.25785773635211E-22"
+        ixz="-4.59808133111633E-24"
+        iyy="1.72181314626797E-06"
+        iyz="-5.87747175411144E-38"
+        izz="1.72181314626797E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LC2_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LC2_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="LC2_Joint"
+    type="fixed">
+    <origin
+      xyz="-0.228600000000002 0 0.3048"
+      rpy="0 0 0" />
+    <parent
+      link="Car2_Link" />
+    <child
+      link="LC2_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link name="RW5_Link">
+    <inertial>
+      <origin
+        xyz="0.0820689053463453 -2.76667577736589E-13 -3.56548124358369E-13"
+        rpy="0 0 0" />
+      <mass
+        value="1.66775253120259" />
+      <inertia
+        ixx="0.0104570476506743"
+        ixy="8.93373419480195E-14"
+        ixz="-3.8454911530143E-15"
+        iyy="0.0061126942803166"
+        iyz="1.50783786856341E-12"
+        izz="0.00611269427405108" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RW5_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RW5_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="RW5_Joint"
+    type="continuous">
+    <origin
+      xyz="0.165099999999686 0.253999999999702 -0.127"
+      rpy="0 0 0" />
+    <parent
+      link="Car2_Link" />
+    <child
+      link="RW5_Link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link name="LW5_Link">
+    <inertial>
+      <origin
+        xyz="-0.0820689053455368 1.89404048001052E-13 5.49699175067531E-13"
+        rpy="0 0 0" />
+      <mass
+        value="1.66775253103352" />
+      <inertia
+        ixx="0.0104570476507198"
+        ixy="3.79338049255016E-14"
+        ixz="-9.09287085062536E-14"
+        iyy="0.00611269427417098"
+        iyz="1.68372477041221E-12"
+        izz="0.00611269428029834" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LW5_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LW5_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="LW5_Joint"
+    type="continuous">
+    <origin
+      xyz="-0.165099999999691 0.253999999999702 -0.127"
+      rpy="0 0 0" />
+    <parent
+      link="Car2_Link" />
+    <child
+      link="LW5_Link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link name="RW6_Link">
+    <inertial>
+      <origin
+        xyz="0.0820689053449425 -1.4477308241112E-12 4.14002165882721E-13"
+        rpy="0 0 0" />
+      <mass
+        value="1.66775253102712" />
+      <inertia
+        ixx="0.0104570476506584"
+        ixy="1.01968486560457E-13"
+        ixz="6.15272579084913E-14"
+        iyy="0.00611269427409758"
+        iyz="-1.6631847525483E-12"
+        izz="0.00611269428026292" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RW6_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RW6_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="RW6_Joint"
+    type="continuous">
+    <origin
+      xyz="0.165099999999686 -0.253999999999701 -0.127"
+      rpy="0 0 0" />
+    <parent
+      link="Car2_Link" />
+    <child
+      link="RW6_Link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link name="LW6_Link">
+    <inertial>
+      <origin
+        xyz="-0.0820689053463468 -8.39328606616618E-14 8.24201817906101E-13"
+        rpy="0 0 0" />
+      <mass
+        value="1.66775253120255" />
+      <inertia
+        ixx="0.0104570476506741"
+        ixy="1.62076453157116E-13"
+        ixz="4.06148379508962E-14"
+        iyy="0.00611269428041104"
+        iyz="-1.55345974537407E-12"
+        izz="0.00611269427395642" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LW6_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LW6_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="LW6_Joint"
+    type="continuous">
+    <origin
+      xyz="-0.165099999999691 -0.2539999999997 -0.127"
+      rpy="0 0 0" />
+    <parent
+      link="Car2_Link" />
+    <child
+      link="LW6_Link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link name="Car3_Link">
+    <inertial>
+      <origin
+        xyz="-1.11022302462516E-16 0.000127496841634933 0.24421534165036"
+        rpy="0 0 0" />
+      <mass
+        value="175.044498886093" />
+      <inertia
+        ixx="11.9312169145333"
+        ixy="2.22044604925031E-15"
+        ixz="9.45460389605867E-16"
+        iyy="6.47664550289358"
+        iyz="0.00528671044409194"
+        izz="11.2172790506502" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/Car3_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/Car3_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Car3_Joint"
+    type="revolute">
+    <origin
+      xyz="-0.108346355700728 -0.874622465635906 0"
+      rpy="0 0 -0.241803643348571" />
+    <parent
+      link="Car2_Link" />
+    <child
+      link="Car3_Link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-0.3491"
+      upper="0.3491"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link name="RC3_Link">
+    <inertial>
+      <origin
+        xyz="0.00712365519438557 4.44089209850063E-16 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.0158054597456757" />
+      <inertia
+        ixx="2.83905825008157E-06"
+        ixy="1.32348898008484E-22"
+        ixz="1.70731301750709E-24"
+        iyy="1.72181314626797E-06"
+        iyz="-2.33323373056256E-26"
+        izz="1.72181314626797E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RC3_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RC3_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="RC3_Joint"
+    type="fixed">
+    <origin
+      xyz="0.2286 0 0.3048"
+      rpy="0 0 0" />
+    <parent
+      link="Car3_Link" />
+    <child
+      link="RC3_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link name="LC3_Link">
+    <inertial>
+      <origin
+        xyz="-0.00712365519438563 0 -5.55111512312578E-17"
+        rpy="0 0 0" />
+      <mass
+        value="0.0158054597456757" />
+      <inertia
+        ixx="2.83905825008157E-06"
+        ixy="-2.11758236813575E-22"
+        ixz="1.70731301750707E-24"
+        iyy="1.72181314626797E-06"
+        iyz="-2.33323373056139E-26"
+        izz="1.72181314626797E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LC3_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LC3_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="LC3_Joint"
+    type="fixed">
+    <origin
+      xyz="-0.2286 0 0.3048"
+      rpy="0 0 0" />
+    <parent
+      link="Car3_Link" />
+    <child
+      link="LC3_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link name="RearCam_Link">
+    <inertial>
+      <origin
+        xyz="-1.66533453693773E-16 -0.00712365519438496 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.0158054597456756" />
+      <inertia
+        ixx="1.72181314626794E-06"
+        ixy="4.2351647362715E-22"
+        ixz="-3.46387800433288E-25"
+        iyy="2.83905825008154E-06"
+        iyz="-2.53464705673556E-23"
+        izz="1.72181314626794E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RearCam_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RearCam_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="RearCam_Joint"
+    type="fixed">
+    <origin
+      xyz="0 -0.381 0.3048"
+      rpy="0 0 0" />
+    <parent
+      link="Car3_Link" />
+    <child
+      link="RearCam_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link name="RW7_Link">
+    <inertial>
+      <origin
+        xyz="0.0820689053458007 1.18793863634892E-12 -2.32283636769637E-12"
+        rpy="0 0 0" />
+      <mass
+        value="1.6677525311434" />
+      <inertia
+        ixx="0.0104570476506371"
+        ixy="-2.54843889047063E-14"
+        ixz="-9.57457155653706E-14"
+        iyy="0.00611269427388568"
+        iyz="1.0861664913734E-12"
+        izz="0.00611269428045278" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RW7_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RW7_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="RW7_Joint"
+    type="continuous">
+    <origin
+      xyz="0.1651 0.254 -0.127"
+      rpy="0 0 0" />
+    <parent
+      link="Car3_Link" />
+    <child
+      link="RW7_Link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link name="LW7_Link">
+    <inertial>
+      <origin
+        xyz="-0.0820689053436829 2.33546515460148E-12 1.18341170196601E-11"
+        rpy="0 0 0" />
+      <mass
+        value="1.66775253093426" />
+      <inertia
+        ixx="0.0104570476508781"
+        ixy="1.88067877243681E-13"
+        ixz="-2.03721964849043E-13"
+        iyy="0.0061126942783817"
+        iyz="-3.36397661804347E-12"
+        izz="0.00611269427624894" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LW7_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LW7_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="LW7_Joint"
+    type="continuous">
+    <origin
+      xyz="-0.1651 0.254 -0.127"
+      rpy="0 0 0" />
+    <parent
+      link="Car3_Link" />
+    <child
+      link="LW7_Link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link name="RW8_Link">
+    <inertial>
+      <origin
+        xyz="0.0820689053436831 -2.33502106539163E-12 1.18351994871091E-11"
+        rpy="0 0 0" />
+      <mass
+        value="1.66775253093428" />
+      <inertia
+        ixx="0.0104570476508783"
+        ixy="1.88059420466735E-13"
+        ixz="2.03715394589134E-13"
+        iyy="0.00611269427838181"
+        iyz="3.36396767246374E-12"
+        izz="0.00611269427624897" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RW8_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/RW8_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="RW8_Joint"
+    type="continuous">
+    <origin
+      xyz="0.1651 -0.254 -0.127"
+      rpy="0 0 0" />
+    <parent
+      link="Car3_Link" />
+    <child
+      link="RW8_Link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+  <link name="LW8_Link">
+    <inertial>
+      <origin
+        xyz="-0.0820689053459285 -5.38236122338276E-13 -1.36901601166528E-12"
+        rpy="0 0 0" />
+      <mass
+        value="1.6677525310903" />
+      <inertia
+        ixx="0.0104570476506993"
+        ixy="-1.10780742218486E-13"
+        ixz="1.42183834522069E-13"
+        iyy="0.00611269427385825"
+        iyz="-1.1054932900876E-12"
+        izz="0.00611269428059596" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LW8_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://train/meshes/LW8_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="LW8_Joint"
+    type="continuous">
+    <origin
+      xyz="-0.1651 -0.254 -0.127"
+      rpy="0 0 0" />
+    <parent
+      link="Car3_Link" />
+    <child
+      link="LW8_Link" />
+    <axis
+      xyz="1 0 0" />
+  </joint>
+
+  <gazebo reference="Chassis">
+    <xacro:body_color_chasis />
+  </gazebo>
+
+<ros2_control name="GazeboSystem" type="system">
+  <hardware>
+      <plugin>gazebo_ros2_control/GazeboSystem</plugin>
+  </hardware>
+
+  <joint name="RW2_Joint">
+      <command_interface name="velocity">
+          <param name="min">-1000.0</param>
+          <param name="max">1000.0</param>
+      </command_interface>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+  </joint>
+  <joint name="LW2_Joint">
+      <command_interface name="velocity">
+          <param name="min">-1000.0</param>
+          <param name="max">1000.0</param>
+      </command_interface>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+  </joint>
+
+ <joint name="RWMount_Joint">
+     <command_interface name="position">
+         <param name="min">-0.8</param>
+         <param name="max">0.8</param>
+     </command_interface>
+     <state_interface name="position"/>
+     <state_interface name="velocity"/>
+ </joint>
+ <joint name="LWMount_Joint">
+     <command_interface name="position">
+         <param name="min">-0.8</param>
+         <param name="max">0.8</param>
+     </command_interface>
+     <state_interface name="position"/>
+     <state_interface name="velocity"/>
+ </joint>
+
+</ros2_control>
+
+<gazebo>
+    <plugin filename="libgazebo_ros2_control.so" name="gazebo_ros2_control">
+        <parameters>$(find train)/config/control.yaml</parameters>
+    </plugin>
+</gazebo>
+
+</robot>

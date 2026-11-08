@@ -1,0 +1,110 @@
+[0.000000] (-) TimerEvent: {}
+[0.000266] (train) JobQueued: {'identifier': 'train', 'dependencies': OrderedDict()}
+[0.000357] (train) JobStarted: {'identifier': 'train'}
+[0.005803] (train) JobProgress: {'identifier': 'train', 'progress': 'cmake'}
+[0.006135] (train) JobProgress: {'identifier': 'train', 'progress': 'build'}
+[0.006683] (train) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/pranav/p1_ws/build/train', '--', '-j12', '-l12'], 'cwd': '/home/pranav/p1_ws/build/train', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'pranav'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/pranav'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/pranav/p1_ws/src'), ('CAML_LD_LIBRARY_PATH', '/home/pranav/.opam/4.14.0/lib/stublibs:/home/pranav/.opam/4.14.0/lib/ocaml/stublibs:/home/pranav/.opam/4.14.0/lib/ocaml'), ('DESKTOP_SESSION', 'ubuntu'), ('OCAML_TOPLEVEL_PATH', '/home/pranav/.opam/4.14.0/lib/toplevel'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1291'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/pranav/p1_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'pranav'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'pranav'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/pranav/.cargo/bin:/home/pranav/.opam/4.14.0/bin:/usr/bin/cmake:/home/pranav/anaconda3/condabin:/home/pranav/.cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/pranav-Yoga-7-14IRL8:@/tmp/.ICE-unix/1256,unix/pranav-Yoga-7-14IRL8:/tmp/.ICE-unix/1256'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/731a29de_abc1_422f_9f88_38a30c67cb7a'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.IVWUX3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.128'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/pranav/p1_ws/install/train:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/pranav/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('OPAM_SWITCH_PREFIX', '/home/pranav/.opam/4.14.0'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/pranav/p1_ws/build/train'), ('TURTLEBOT3_MODEL', 'burger'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/pranav/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('OPAM_LAST_ENV', '/home/pranav/.opam/.last-env/env-42b15503c5ce7b5c2014fe008de3c323-0'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('MANPATH', ':/home/pranav/.opam/4.14.0/man'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/pranav/p1_ws/install/train:/home/pranav/SDKs/lib/cmake/Kinematics:/home/pranav/SDKs/lib/cmake/Kinematics::/opt/ros/humble')]), 'shell': False}
+[0.038107] (train) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099500] (-) TimerEvent: {}
+[0.137057] (train) StdoutLine: {'line': b'-- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)\n'}
+[0.170250] (train) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.174272] (train) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.181323] (train) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.191561] (train) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.199691] (-) TimerEvent: {}
+[0.204723] (train) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.250553] (train) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[0.251684] (train) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[0.251868] (train) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[0.287898] (train) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.290283] (train) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.299920] (-) TimerEvent: {}
+[0.386416] (train) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.400059] (-) TimerEvent: {}
+[0.427758] (train) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.464280] (train) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.477252] (train) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.500229] (-) TimerEvent: {}
+[0.572122] (train) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.572396] (train) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.600477] (-) TimerEvent: {}
+[0.664235] (train) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.666007] (train) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.700698] (-) TimerEvent: {}
+[0.801031] (-) TimerEvent: {}
+[0.833891] (train) StdoutLine: {'line': b'-- Found xacro: 2.1.1 (/opt/ros/humble/share/xacro/cmake)\n'}
+[0.834281] (train) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.879733] (train) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[0.880162] (train) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.880412] (train) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[0.881733] (train) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.882046] (train) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.884589] (train) StdoutLine: {'line': b'-- Generating done\n'}
+[0.886040] (train) StdoutLine: {'line': b'-- Build files have been written to: /home/pranav/p1_ws/build/train\n'}
+[0.901188] (-) TimerEvent: {}
+[0.913380] (train) CommandEnded: {'returncode': 0}
+[0.914496] (train) JobProgress: {'identifier': 'train', 'progress': 'install'}
+[0.923846] (train) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/pranav/p1_ws/build/train'], 'cwd': '/home/pranav/p1_ws/build/train', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'pranav'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/pranav'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/pranav/p1_ws/src'), ('CAML_LD_LIBRARY_PATH', '/home/pranav/.opam/4.14.0/lib/stublibs:/home/pranav/.opam/4.14.0/lib/ocaml/stublibs:/home/pranav/.opam/4.14.0/lib/ocaml'), ('DESKTOP_SESSION', 'ubuntu'), ('OCAML_TOPLEVEL_PATH', '/home/pranav/.opam/4.14.0/lib/toplevel'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1291'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/pranav/p1_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'pranav'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'pranav'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/pranav/.cargo/bin:/home/pranav/.opam/4.14.0/bin:/usr/bin/cmake:/home/pranav/anaconda3/condabin:/home/pranav/.cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/pranav-Yoga-7-14IRL8:@/tmp/.ICE-unix/1256,unix/pranav-Yoga-7-14IRL8:/tmp/.ICE-unix/1256'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/731a29de_abc1_422f_9f88_38a30c67cb7a'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.IVWUX3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.128'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/pranav/p1_ws/install/train:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/pranav/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('OPAM_SWITCH_PREFIX', '/home/pranav/.opam/4.14.0'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/pranav/p1_ws/build/train'), ('TURTLEBOT3_MODEL', 'burger'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/pranav/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('OPAM_LAST_ENV', '/home/pranav/.opam/.last-env/env-42b15503c5ce7b5c2014fe008de3c323-0'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('MANPATH', ':/home/pranav/.opam/4.14.0/man'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/pranav/p1_ws/install/train:/home/pranav/SDKs/lib/cmake/Kinematics:/home/pranav/SDKs/lib/cmake/Kinematics::/opt/ros/humble')]), 'shell': False}
+[0.934152] (train) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.934570] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//urdf\n'}
+[0.934726] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//urdf/train.csv\n'}
+[0.934880] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//urdf/train.urdf.xacro\n'}
+[0.935050] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//urdf/file.txt\n'}
+[0.935173] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes\n'}
+[0.935293] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/LWMount_Link.STL\n'}
+[0.935414] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/RW3_Link.STL\n'}
+[0.935683] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/RW4_Link.STL\n'}
+[0.936458] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/LW1_Link.STL\n'}
+[0.937508] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/RC3_Link.STL\n'}
+[0.937777] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/LW4_Link.STL\n'}
+[0.938190] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/RC1_Link.STL\n'}
+[0.938440] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/LW6_Link.STL\n'}
+[0.938998] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/RW2_Link.STL\n'}
+[0.939781] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/Car1_Link.STL\n'}
+[0.940043] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/RWMount_Link.STL\n'}
+[0.940172] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/RW5_Link.STL\n'}
+[0.940434] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/RearCam_Link.STL\n'}
+[0.940556] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/RC2_Link.STL\n'}
+[0.940673] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/Car3_Link.STL\n'}
+[0.940778] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/Chassis.STL\n'}
+[0.940906] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/LC2_Link.STL\n'}
+[0.941024] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/LW2_Link.STL\n'}
+[0.941671] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/LC1_Link.STL\n'}
+[0.941871] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/LW8_Link.STL\n'}
+[0.942225] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/LW5_Link.STL\n'}
+[0.942819] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/RW7_Link.STL\n'}
+[0.943300] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/LW7_Link.STL\n'}
+[0.943824] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/Car2_Link.STL\n'}
+[0.944019] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/LC3_Link.STL\n'}
+[0.944110] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/LiDar_Link.STL\n'}
+[0.944191] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/RW8_Link.STL\n'}
+[0.944490] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/LW3_Link.STL\n'}
+[0.944948] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/file.txt\n'}
+[0.945127] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/RW6_Link.STL\n'}
+[0.945415] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//meshes/RW1_Link.STL\n'}
+[0.945814] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//launch\n'}
+[0.945945] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//launch/gazebo.launch.py\n'}
+[0.946050] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//launch/spawn_robot_ros2.launch.py\n'}
+[0.946154] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//launch/robot_description_publisher.py\n'}
+[0.946247] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//worlds\n'}
+[0.946347] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train//worlds/empty_world.world\n'}
+[0.946462] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/include/train\n'}
+[0.946559] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/lib/train/robot_description_publisher.py\n'}
+[0.946659] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/ament_index/resource_index/package_run_dependencies/train\n'}
+[0.946735] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/ament_index/resource_index/parent_prefix_path/train\n'}
+[0.946810] (train) StdoutLine: {'line': b'-- Up-to-date: /home/pranav/p1_ws/install/train/share/train/environment/ament_prefix_path.sh\n'}
+[0.946894] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train/environment/ament_prefix_path.dsv\n'}
+[0.946972] (train) StdoutLine: {'line': b'-- Up-to-date: /home/pranav/p1_ws/install/train/share/train/environment/path.sh\n'}
+[0.947046] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train/environment/path.dsv\n'}
+[0.947121] (train) StdoutLine: {'line': b'-- Up-to-date: /home/pranav/p1_ws/install/train/share/train/local_setup.bash\n'}
+[0.947204] (train) StdoutLine: {'line': b'-- Up-to-date: /home/pranav/p1_ws/install/train/share/train/local_setup.sh\n'}
+[0.947279] (train) StdoutLine: {'line': b'-- Up-to-date: /home/pranav/p1_ws/install/train/share/train/local_setup.zsh\n'}
+[0.947352] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train/local_setup.dsv\n'}
+[0.947428] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train/package.dsv\n'}
+[0.947507] (train) StdoutLine: {'line': b'-- Up-to-date: /home/pranav/p1_ws/install/train/share/ament_index/resource_index/packages/train\n'}
+[0.947587] (train) StdoutLine: {'line': b'-- Up-to-date: /home/pranav/p1_ws/install/train/share/train/cmake/trainConfig.cmake\n'}
+[0.947666] (train) StdoutLine: {'line': b'-- Up-to-date: /home/pranav/p1_ws/install/train/share/train/cmake/trainConfig-version.cmake\n'}
+[0.947749] (train) StdoutLine: {'line': b'-- Installing: /home/pranav/p1_ws/install/train/share/train/package.xml\n'}
+[0.949146] (train) CommandEnded: {'returncode': 0}
+[0.966501] (train) JobEnded: {'identifier': 'train', 'rc': 0}
+[0.967058] (-) EventReactorShutdown: {}

@@ -1,0 +1,4 @@
+source;share/train/local_setup.bash
+source;share/train/local_setup.dsv
+source;share/train/local_setup.sh
+source;share/train/local_setup.zsh

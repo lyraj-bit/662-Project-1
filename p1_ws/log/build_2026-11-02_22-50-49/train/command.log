@@ -1,0 +1,6 @@
+Invoking command in '/home/pranav/p1_ws/build/train': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/pranav/p1_ws/src/train -DCMAKE_INSTALL_PREFIX=/home/pranav/p1_ws/install/train
+Invoked command in '/home/pranav/p1_ws/build/train' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/pranav/p1_ws/src/train -DCMAKE_INSTALL_PREFIX=/home/pranav/p1_ws/install/train
+Invoking command in '/home/pranav/p1_ws/build/train': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pranav/p1_ws/build/train -- -j12 -l12
+Invoked command in '/home/pranav/p1_ws/build/train' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/pranav/p1_ws/build/train -- -j12 -l12
+Invoking command in '/home/pranav/p1_ws/build/train': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pranav/p1_ws/build/train
+Invoked command in '/home/pranav/p1_ws/build/train' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/pranav/p1_ws/build/train

@@ -1,0 +1,132 @@
+[0.008s] Invoking command in '/home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/build/train': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/build/train -- -j8 -l8
+[0.025s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.120s] -- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)
+[0.138s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.140s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.144s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.152s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.161s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.192s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.193s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.215s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.215s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.290s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.421s] -- Found xacro: 2.1.1 (/opt/ros/humble/share/xacro/cmake)
+[0.421s] -- Found ros2_control: 2.54.3 (/opt/ros/humble/share/ros2_control/cmake)
+[0.421s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.476s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.476s] -- Added test 'lint_cmake' to check CMake code style
+[0.476s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.478s] -- Added test 'xmllint' to check XML markup files
+[0.478s] -- Configuring done
+[0.482s] -- Generating done
+[0.485s] -- Build files have been written to: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/build/train
+[0.504s] Invoked command in '/home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/build/train' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/build/train -- -j8 -l8
+[0.511s] Invoking command in '/home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/build/train': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/build/train
+[0.516s] -- Install configuration: ""
+[0.516s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//urdf
+[0.516s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//urdf/file.txt
+[0.516s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//urdf/train.csv
+[0.517s] -- Installing: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//urdf/train.urdf.xacro
+[0.517s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes
+[0.517s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LW8_Link.STL
+[0.517s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RW6_Link.STL
+[0.517s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LWMount_Link.STL
+[0.517s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LC3_Link.STL
+[0.517s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/file.txt
+[0.517s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LC1_Link.STL
+[0.517s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/Car3_Link.STL
+[0.517s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LW1_Link.STL
+[0.517s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LW2_Link.STL
+[0.517s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LW5_Link.STL
+[0.517s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RC3_Link.STL
+[0.517s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RW8_Link.STL
+[0.517s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LC2_Link.STL
+[0.518s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RW4_Link.STL
+[0.518s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/Chassis.STL
+[0.518s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/Car1_Link.STL
+[0.518s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RW3_Link.STL
+[0.518s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RW7_Link.STL
+[0.518s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RW2_Link.STL
+[0.518s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LiDar_Link.STL
+[0.518s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LW4_Link.STL
+[0.518s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RearCam_Link.STL
+[0.518s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RWMount_Link.STL
+[0.518s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RC1_Link.STL
+[0.518s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LW6_Link.STL
+[0.518s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LW3_Link.STL
+[0.518s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RW5_Link.STL
+[0.518s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RC2_Link.STL
+[0.518s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RW1_Link.STL
+[0.518s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/Car2_Link.STL
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LW7_Link.STL
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//launch
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//launch/spawn_robot_ros2.launch.py
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//launch/robot_description_publisher.py
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//launch/gazebo.launch.py
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//worlds
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//worlds/empty_world.world
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//config
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//config/file.txt
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//config/joint_names_train.yaml
+[0.519s] -- Installing: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//config/control.yaml
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//urdf
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//urdf/file.txt
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//urdf/train.csv
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//urdf/train.urdf.xacro
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LW8_Link.STL
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RW6_Link.STL
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LWMount_Link.STL
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LC3_Link.STL
+[0.519s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/file.txt
+[0.520s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LC1_Link.STL
+[0.520s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/Car3_Link.STL
+[0.520s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LW1_Link.STL
+[0.520s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LW2_Link.STL
+[0.520s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LW5_Link.STL
+[0.520s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RC3_Link.STL
+[0.520s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RW8_Link.STL
+[0.520s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LC2_Link.STL
+[0.520s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RW4_Link.STL
+[0.521s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/Chassis.STL
+[0.521s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/Car1_Link.STL
+[0.521s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RW3_Link.STL
+[0.521s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RW7_Link.STL
+[0.521s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RW2_Link.STL
+[0.521s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LiDar_Link.STL
+[0.521s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LW4_Link.STL
+[0.521s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RearCam_Link.STL
+[0.521s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RWMount_Link.STL
+[0.521s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RC1_Link.STL
+[0.521s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LW6_Link.STL
+[0.522s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LW3_Link.STL
+[0.522s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RW5_Link.STL
+[0.522s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RC2_Link.STL
+[0.522s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/RW1_Link.STL
+[0.522s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/Car2_Link.STL
+[0.522s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//meshes/LW7_Link.STL
+[0.522s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//launch
+[0.522s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//launch/spawn_robot_ros2.launch.py
+[0.522s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//launch/robot_description_publisher.py
+[0.522s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//launch/gazebo.launch.py
+[0.522s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//worlds
+[0.522s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train//worlds/empty_world.world
+[0.522s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/include/train
+[0.523s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/lib/train/robot_description_publisher.py
+[0.523s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/ament_index/resource_index/package_run_dependencies/train
+[0.523s] -- Installing: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/ament_index/resource_index/parent_prefix_path/train
+[0.523s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train/environment/ament_prefix_path.sh
+[0.523s] -- Installing: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train/environment/ament_prefix_path.dsv
+[0.523s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train/environment/path.sh
+[0.523s] -- Installing: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train/environment/path.dsv
+[0.523s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train/local_setup.bash
+[0.523s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train/local_setup.sh
+[0.523s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train/local_setup.zsh
+[0.523s] -- Installing: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train/local_setup.dsv
+[0.523s] -- Installing: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train/package.dsv
+[0.523s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/ament_index/resource_index/packages/train
+[0.524s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train/cmake/trainConfig.cmake
+[0.524s] -- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train/cmake/trainConfig-version.cmake
+[0.524s] -- Installing: /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/install/train/share/train/package.xml
+[0.524s] Invoked command in '/home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/build/train' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rylandf/ENPM662/Project_1/662-Project-1-main/p1_ws/build/train

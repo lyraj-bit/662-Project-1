@@ -1,0 +1,190 @@
+[0.000000] (-) TimerEvent: {}
+[0.000093] (train) JobQueued: {'identifier': 'train', 'dependencies': OrderedDict()}
+[0.000136] (train) JobStarted: {'identifier': 'train'}
+[0.004778] (train) JobProgress: {'identifier': 'train', 'progress': 'cmake'}
+[0.005081] (train) Command: {'cmd': ['/usr/bin/cmake', '/home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/src/train', '-DCMAKE_INSTALL_PREFIX=/home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train'], 'cwd': '/home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/build/train', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rylandf'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rylandf'), ('OLDPWD', '/home/rylandf/ENPM662/Project_1'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1908'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'rylandf'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rylandf'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ryland-desktop:@/tmp/.ICE-unix/1625,unix/ryland-desktop:/tmp/.ICE-unix/1625'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/24e8386e_f4ec_40a1_aab6_d92fb6c10657'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/build/train'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099530] (-) TimerEvent: {}
+[0.199853] (-) TimerEvent: {}
+[0.300239] (-) TimerEvent: {}
+[0.334679] (train) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.400290] (-) TimerEvent: {}
+[0.500640] (-) TimerEvent: {}
+[0.543101] (train) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.555018] (train) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.600732] (-) TimerEvent: {}
+[0.611038] (train) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.617629] (train) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.618351] (train) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.619352] (train) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.623572] (train) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.689753] (train) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.696386] (train) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.696620] (train) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.696996] (train) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.700887] (-) TimerEvent: {}
+[0.705819] (train) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.800997] (-) TimerEvent: {}
+[0.826282] (train) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.901198] (-) TimerEvent: {}
+[0.972826] (train) StdoutLine: {'line': b'-- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)\n'}
+[1.001277] (-) TimerEvent: {}
+[1.046683] (train) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.056558] (train) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.073864] (train) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.101346] (-) TimerEvent: {}
+[1.115220] (train) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.139775] (train) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.201425] (-) TimerEvent: {}
+[1.240674] (train) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[1.242815] (train) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[1.242945] (train) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.301611] (-) TimerEvent: {}
+[1.311681] (train) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.316535] (train) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.401731] (-) TimerEvent: {}
+[1.426183] (train) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.449202] (train) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.477894] (train) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.491727] (train) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.501840] (-) TimerEvent: {}
+[1.579634] (train) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.579844] (train) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.601954] (-) TimerEvent: {}
+[1.629429] (train) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.630151] (train) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.702060] (-) TimerEvent: {}
+[1.802277] (-) TimerEvent: {}
+[1.902578] (-) TimerEvent: {}
+[1.930561] (train) StdoutLine: {'line': b'-- Found xacro: 2.1.1 (/opt/ros/humble/share/xacro/cmake)\n'}
+[1.933577] (train) StdoutLine: {'line': b'-- Found ros2_control: 2.54.3 (/opt/ros/humble/share/ros2_control/cmake)\n'}
+[1.935683] (train) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[2.002766] (-) TimerEvent: {}
+[2.043327] (train) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.043475] (train) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[2.043543] (train) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.045592] (train) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[2.049261] (train) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.051451] (train) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[2.063318] (train) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[2.063420] (train) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[2.065169] (train) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.066905] (train) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.070338] (train) StdoutLine: {'line': b'-- Generating done\n'}
+[2.072354] (train) StdoutLine: {'line': b'-- Build files have been written to: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/build/train\n'}
+[2.079031] (train) CommandEnded: {'returncode': 0}
+[2.080347] (train) JobProgress: {'identifier': 'train', 'progress': 'build'}
+[2.080529] (train) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/build/train', '--', '-j8', '-l8'], 'cwd': '/home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/build/train', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rylandf'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rylandf'), ('OLDPWD', '/home/rylandf/ENPM662/Project_1'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1908'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'rylandf'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rylandf'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ryland-desktop:@/tmp/.ICE-unix/1625,unix/ryland-desktop:/tmp/.ICE-unix/1625'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/24e8386e_f4ec_40a1_aab6_d92fb6c10657'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/build/train'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[2.102880] (-) TimerEvent: {}
+[2.107098] (train) CommandEnded: {'returncode': 0}
+[2.107875] (train) JobProgress: {'identifier': 'train', 'progress': 'install'}
+[2.113061] (train) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/build/train'], 'cwd': '/home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/build/train', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rylandf'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rylandf'), ('OLDPWD', '/home/rylandf/ENPM662/Project_1'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1908'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'rylandf'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rylandf'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ryland-desktop:@/tmp/.ICE-unix/1625,unix/ryland-desktop:/tmp/.ICE-unix/1625'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/24e8386e_f4ec_40a1_aab6_d92fb6c10657'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/build/train'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[2.118175] (train) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[2.118318] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//urdf\n'}
+[2.118392] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//urdf/train.csv\n'}
+[2.118569] (train) StdoutLine: {'line': b'-- Installing: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//urdf/train.urdf.xacro\n'}
+[2.118726] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes\n'}
+[2.118778] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LW8_Link.STL\n'}
+[2.118826] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RW6_Link.STL\n'}
+[2.118873] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LWMount_Link.STL\n'}
+[2.118917] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LC3_Link.STL\n'}
+[2.118961] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LC1_Link.STL\n'}
+[2.119004] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/Car3_Link.STL\n'}
+[2.119048] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LW1_Link.STL\n'}
+[2.119218] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LW2_Link.STL\n'}
+[2.119294] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LW5_Link.STL\n'}
+[2.119338] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RC3_Link.STL\n'}
+[2.119381] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RW8_Link.STL\n'}
+[2.119424] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LC2_Link.STL\n'}
+[2.119467] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RW4_Link.STL\n'}
+[2.119509] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/Chassis.STL\n'}
+[2.119551] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/Car1_Link.STL\n'}
+[2.119593] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RW3_Link.STL\n'}
+[2.119637] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RW7_Link.STL\n'}
+[2.119680] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RW2_Link.STL\n'}
+[2.119722] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LiDar_Link.STL\n'}
+[2.119764] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LW4_Link.STL\n'}
+[2.119806] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RearCam_Link.STL\n'}
+[2.119848] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RWMount_Link.STL\n'}
+[2.119890] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RC1_Link.STL\n'}
+[2.119932] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LW6_Link.STL\n'}
+[2.119975] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LW3_Link.STL\n'}
+[2.120017] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RW5_Link.STL\n'}
+[2.120070] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RC2_Link.STL\n'}
+[2.120118] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RW1_Link.STL\n'}
+[2.120271] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/Car2_Link.STL\n'}
+[2.120312] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LW7_Link.STL\n'}
+[2.120355] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//launch\n'}
+[2.120397] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//launch/spawn_robot_ros2.launch.py\n'}
+[2.120453] (train) StdoutLine: {'line': b'-- Installing: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//launch/debug.launch.py\n'}
+[2.120526] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//launch/robot_description_publisher.py\n'}
+[2.120598] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//launch/gazebo.launch.py\n'}
+[2.120670] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//launch/display.launch.py\n'}
+[2.120713] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//worlds\n'}
+[2.120755] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//worlds/empty_world.world\n'}
+[2.120798] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//config\n'}
+[2.120840] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//config/file.txt\n'}
+[2.120882] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//config/joint_names_train.yaml\n'}
+[2.120924] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//config/control.yaml\n'}
+[2.120967] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//urdf\n'}
+[2.121029] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//urdf/train.csv\n'}
+[2.121070] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//urdf/train.urdf.xacro\n'}
+[2.121110] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes\n'}
+[2.121190] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LW8_Link.STL\n'}
+[2.121230] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RW6_Link.STL\n'}
+[2.121270] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LWMount_Link.STL\n'}
+[2.121309] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LC3_Link.STL\n'}
+[2.121363] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LC1_Link.STL\n'}
+[2.121404] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/Car3_Link.STL\n'}
+[2.121444] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LW1_Link.STL\n'}
+[2.121484] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LW2_Link.STL\n'}
+[2.121525] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LW5_Link.STL\n'}
+[2.121567] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RC3_Link.STL\n'}
+[2.121609] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RW8_Link.STL\n'}
+[2.121650] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LC2_Link.STL\n'}
+[2.121784] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RW4_Link.STL\n'}
+[2.121941] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/Chassis.STL\n'}
+[2.121985] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/Car1_Link.STL\n'}
+[2.122027] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RW3_Link.STL\n'}
+[2.122069] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RW7_Link.STL\n'}
+[2.122114] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RW2_Link.STL\n'}
+[2.122273] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LiDar_Link.STL\n'}
+[2.122388] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LW4_Link.STL\n'}
+[2.122470] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RearCam_Link.STL\n'}
+[2.122544] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RWMount_Link.STL\n'}
+[2.122632] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RC1_Link.STL\n'}
+[2.122702] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LW6_Link.STL\n'}
+[2.122764] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LW3_Link.STL\n'}
+[2.122807] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RW5_Link.STL\n'}
+[2.122850] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RC2_Link.STL\n'}
+[2.122893] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/RW1_Link.STL\n'}
+[2.122935] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/Car2_Link.STL\n'}
+[2.122978] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//meshes/LW7_Link.STL\n'}
+[2.123020] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//launch\n'}
+[2.123063] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//launch/spawn_robot_ros2.launch.py\n'}
+[2.123105] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//launch/debug.launch.py\n'}
+[2.123299] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//launch/robot_description_publisher.py\n'}
+[2.123346] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//launch/gazebo.launch.py\n'}
+[2.123389] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//launch/display.launch.py\n'}
+[2.123433] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//worlds\n'}
+[2.123476] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//worlds/empty_world.world\n'}
+[2.123655] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/include/train\n'}
+[2.123699] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/lib/train/robot_description_publisher.py\n'}
+[2.123742] (train) StdoutLine: {'line': b'-- Installing: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/lib/train/teleop.py\n'}
+[2.123785] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/ament_index/resource_index/package_run_dependencies/train\n'}
+[2.123828] (train) StdoutLine: {'line': b'-- Installing: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/ament_index/resource_index/parent_prefix_path/train\n'}
+[2.123871] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train/environment/ament_prefix_path.sh\n'}
+[2.123913] (train) StdoutLine: {'line': b'-- Installing: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train/environment/ament_prefix_path.dsv\n'}
+[2.124058] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train/environment/path.sh\n'}
+[2.124104] (train) StdoutLine: {'line': b'-- Installing: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train/environment/path.dsv\n'}
+[2.124217] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train/local_setup.bash\n'}
+[2.124264] (train) StdoutLine: {'line': b'-- Installing: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train/local_setup.sh\n'}
+[2.124307] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train/local_setup.zsh\n'}
+[2.124349] (train) StdoutLine: {'line': b'-- Installing: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train/local_setup.dsv\n'}
+[2.124392] (train) StdoutLine: {'line': b'-- Installing: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train/package.dsv\n'}
+[2.124433] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/ament_index/resource_index/packages/train\n'}
+[2.124476] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train/cmake/trainConfig.cmake\n'}
+[2.124518] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train/cmake/trainConfig-version.cmake\n'}
+[2.124560] (train) StdoutLine: {'line': b'-- Up-to-date: /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train/package.xml\n'}
+[2.124602] (train) CommandEnded: {'returncode': 0}
+[2.136668] (train) JobEnded: {'identifier': 'train', 'rc': 0}
+[2.137053] (-) EventReactorShutdown: {}
