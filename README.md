@@ -9,6 +9,12 @@ colcon build --packages-select train --cmake-clean-cache
 
 teleop:
 ```bash
+ros2 launch train teleop.py
+```
+
+
+teleop:
+```bash
 ros2 run train teleop.py
 ```
 
