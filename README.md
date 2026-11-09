@@ -12,6 +12,9 @@ teleop:
 ros2 run train teleop.py
 ```
 
+press `esc` key to quit teleop node.
+
+
 closed-loop controller:
 ```bash 
 ros2 run train train_goal_controller.py

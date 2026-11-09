@@ -149,8 +149,6 @@ class TrainGoalController(Node):
             wheel_speed
         )
 
-        # Reduce forward speed when significantly misaligned.
-        # Stop driving if the heading error exceeds 90 degrees.
         alignment_factor = max(0.0, math.cos(heading_error))
         wheel_speed *= alignment_factor
 

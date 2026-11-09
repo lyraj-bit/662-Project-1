@@ -37,10 +37,7 @@
 /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//launch/gazebo.launch.py
 /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//launch/display.launch.py
 /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//worlds/simple_world.world
-/home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//worlds/formulapi_track1.world
-/home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//worlds/sonoma_raceway.world
 /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//worlds/empty_world.world
-/home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//worlds/formulapi_track_1.dae
 /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//config/file.txt
 /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//config/joint_names_train.yaml
 /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//config/control.yaml
@@ -83,10 +80,7 @@
 /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//launch/gazebo.launch.py
 /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//launch/display.launch.py
 /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//worlds/simple_world.world
-/home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//worlds/formulapi_track1.world
-/home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//worlds/sonoma_raceway.world
 /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//worlds/empty_world.world
-/home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/share/train//worlds/formulapi_track_1.dae
 /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/lib/train/robot_description_publisher.py
 /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/lib/train/teleop.py
 /home/rylandf/ENPM662/Project_1/662-Project-1/p1_ws/install/train/lib/train/train_goal_controller.py

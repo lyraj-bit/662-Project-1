@@ -1688,7 +1688,7 @@
         <remapping>~/out:=scan</remapping>
       </ros>
       <output_type>sensor_msgs/LaserScan</output_type>
-      <frame_name>add_name_of_your_link</frame_name>
+      <frame_name>LiDar_Link</frame_name>
     </plugin>
   </sensor>
   </gazebo>
