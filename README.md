@@ -7,11 +7,10 @@ colcon build --packages-select train --cmake-clean-cache
 
 ## Executables:
 
-teleop:
+open gazebo sim:
 ```bash
-ros2 launch train teleop.py
+ros2 launch train track.launch.py
 ```
-
 
 teleop:
 ```bash
